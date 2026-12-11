@@ -1,0 +1,17 @@
+{
+  "name": "inventory-production-erp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inventory and Production Controlling System GST - desktop ERP",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "desktop"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "build:frontend": "npm run build --workspace frontend",
+    "dev:desktop": "npm run start --workspace desktop"
+  }
+}
